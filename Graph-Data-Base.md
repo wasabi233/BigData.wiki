@@ -11,6 +11,7 @@ Use the single node processing.
 - all vertices and edges have properties 
 
 ## Installation on Ubuntu 16.04
+The setup guide is based on the page [systemG tool](http://systemg.research.ibm.com/setup.html)
 - Download and unzip
 ```
 wget https://iwm.dhe.ibm.com/sdfdl/v2/regs2/hof/Xa.2/Xb.VNeRoIHA8PiHhYqTFtu2SUif8AYI5h70maTK9WdUy_g/Xc.systemg-tools-1.4.0_linux-64bit.tar.gz/Xd./Xf.LPr.D1vk/Xg.8864271/Xi.swg-isgtd/XY.regsrvs/XZ.3mowmuFmQufZ1tkdxMhN6EUFMpk/systemg-tools-1.4.0_linux-64bit.tar.gz
@@ -40,7 +41,7 @@ sudo ./bin/configuiserver.sh supermgr
 ./bin/startuiserver.sh&
 ``` 
 
-- Initialize and start the Graph Database (Native Store)
+- Initialize and start the Graph Database (Native Store)<br>
 Single-user Configuration:
 ```
 ./bin/runggsserver.sh
