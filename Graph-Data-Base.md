@@ -30,12 +30,14 @@ Configure for single-user mode (ggs) ~ uses Port: 8083
 ```
 sudo ./bin/configuiserver.sh ggs
 ```
+where ggs stands for "gShell and Gremlin server".
 Configure for multi-user mode (supermgr) ~ uses Port: 8755<br>
 A web server monitoring a node or a port where you can passing command.
 ```
 sudo ./bin/configuiserver.sh supermgr
 ```
 
+The port numbers can be changed by modifying `./bin/configuiserver.sh`.
 - Start the UI Server – this communicates with your browser when using the Visualizer interface
 ```
 ./bin/startuiserver.sh&
@@ -51,3 +53,5 @@ Then type CTRL + Z followed by:
 bg (ENTER)
 disown (ENTER)
 ```
+
+- Open the URL for visualizer `http://localhost:9080/systemg/visualizer/` if you run it on the local host.
