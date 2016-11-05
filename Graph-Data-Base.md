@@ -57,3 +57,5 @@ disown (ENTER)
 ```
 
 - Open the URL for visualizer `http://localhost:9080/systemg/visualizer/` if you run it on the local host.
+
+> There is a problem when you see can not connect to the server, something wrong happened in ggs. Restart it as permission is correct.
