@@ -32,6 +32,7 @@ sudo ./bin/configuiserver.sh ggs
 ```
 where ggs stands for "gShell and Gremlin server".
 Configure for multi-user mode (supermgr) ~ uses Port: 8755<br>
+
 A web server monitoring a node or a port where you can passing command.
 ```
 sudo ./bin/configuiserver.sh supermgr
@@ -48,6 +49,7 @@ Single-user Configuration:
 ```
 ./bin/runggsserver.sh
 ```
+ggs server is the database server and the each transitions you did will be written in the log.
 Then type CTRL + Z followed by:
 ```
 bg (ENTER)
